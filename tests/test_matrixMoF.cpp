@@ -1,7 +1,7 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-#include "Matrix.h"
+#include "../Matrix.h"
 using namespace std;
 // catch what displayMatrix prints
 string getText(Matrix& m) {
