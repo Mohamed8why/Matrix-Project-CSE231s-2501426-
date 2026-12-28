@@ -2,7 +2,7 @@
 // Tests: Complex * and /, Matrix isSquare, isSameSize, getIsValid
 #include <iostream>
 #include <string>
-#include "Matrix.h"
+#include "../Matrix.h"
 using namespace std;
 
 void check(string name, bool ok) {
