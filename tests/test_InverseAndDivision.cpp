@@ -1,8 +1,8 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-#include "Matrix.h"
-#include "Complex.h"
+#include "../Matrix.h"
+#include "../Complex.h"
 
 using namespace std;
 
