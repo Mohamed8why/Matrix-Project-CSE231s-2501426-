@@ -1,7 +1,7 @@
 // Test main for Matrix::operator^ (runs on its own)
 #include <iostream>
-#include "Complex.h"
-#include "Matrix.h"
+#include "../Complex.h"
+#include "../Matrix.h"
 using namespace std;
 
 
