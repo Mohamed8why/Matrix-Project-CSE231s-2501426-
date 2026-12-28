@@ -4,7 +4,7 @@
 C++ Matrix and Complex-number CLI calculator. Presented to Prof. Dr. Bassem Abdallah as a final course project.
 
 ## Architecture Diagram
-![Matrix Design Diagram](MatrixDesign.drawio.png)
+![Matrix Design Diagram](MatrixDesign.jpeg)
 
 ## Project Structure
 - `Complex.h` / `ComplexSource.cpp` — Complex number class and operations
