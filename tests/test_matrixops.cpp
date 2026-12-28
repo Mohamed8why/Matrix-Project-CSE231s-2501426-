@@ -1,7 +1,7 @@
 #include <iostream>
 #include <cmath>
-#include "Matrix.h"
-#include "Complex.h"
+#include "../Matrix.h"
+#include "../Complex.h"
 #include <sstream>
 
 using namespace std;
